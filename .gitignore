@@ -1,0 +1,27 @@
+# trend-collector 스킬 전용 gitignore
+# 루트 .gitignore에 더해 이 폴더 안에서만 적용
+
+# 환경변수 (절대 commit 금지)
+.env
+
+# 일자별 raw 스냅샷 (용량 + 재현 가능)
+data/snapshots/
+
+# Python venv
+.venv/
+
+# 로그
+*.log
+logs/
+
+# 캐시
+.cache/
+
+# setuptools build artifacts
+*.egg-info/
+build/
+dist/
+
+# stdout 로그 (run.log는 이미 *.log로 잡힘)
+run.stdout.log
+.omc/
